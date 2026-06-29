@@ -1,0 +1,1 @@
+(consult-claude :fetcher github :repo "amiorin/consult-claude")
